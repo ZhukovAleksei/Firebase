@@ -3,9 +3,11 @@ package com.example.newmedia.viewmodel
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.MutableLiveData
+import com.example.newmedia.db.AppDb
 import com.example.newmedia.dto.Post
 import com.example.newmedia.repository.PostRepository
 import com.example.newmedia.repository.PostRepositoryFileImpl
+import com.example.newmedia.repository.PostRepositorySQLiteImpl
 
 private val empty = Post(
     id = 0,
@@ -22,7 +24,10 @@ private val empty = Post(
 
 class PostViewModel(application: Application) : AndroidViewModel(application) {
 
-    private val repository: PostRepository = PostRepositoryFileImpl(application)
+    private val repository: PostRepository = PostRepositorySQLiteImpl(
+        AppDb.getInstance(application).postDao
+    )
+
     val editer = MutableLiveData(empty)
 
     val data = repository.getAll()

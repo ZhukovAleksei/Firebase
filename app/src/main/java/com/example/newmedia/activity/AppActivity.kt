@@ -28,6 +28,7 @@ class AppActivity : AppCompatActivity() {
                     .show()
                 return@let
             }
+
             findNavController(R.id.nav_controller).navigate(
                 R.id.action_feedFragment_to_newPostFragment2,
                 Bundle().apply {

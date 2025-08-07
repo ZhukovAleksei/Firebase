@@ -7,8 +7,8 @@ data class Post (
     val content: String,
     val likedByMe: Boolean,
 
-    val countLikes:Long,
-    val countShare:Long,
-    val countViews:Long,
+    val countLikes:Int,
+    val countShare:Int,
+    val countViews:Int,
     val repostByMe:Boolean
     )
