@@ -7,6 +7,7 @@ import androidx.navigation.findNavController
 import com.example.newmedia.activity.NewPostFragment.Companion.textArg
 import com.example.newmedia.R
 import com.example.newmedia.databinding.ActivityAppBinding
+import com.example.newmedia.entity.PostEntity
 import com.google.android.material.snackbar.Snackbar
 
 class AppActivity : AppCompatActivity() {
