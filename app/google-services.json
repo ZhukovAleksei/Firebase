@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "338824600248",
+    "project_id": "newmedia-b8218",
+    "storage_bucket": "newmedia-b8218.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338824600248:android:6765fbe5217b0472bb324d",
+        "android_client_info": {
+          "package_name": "com.example.newmedia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEKjuqvoTJuyh0htwQTBsaRlonYm8Hpn8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

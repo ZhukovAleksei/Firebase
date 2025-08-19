@@ -10,7 +10,6 @@ class PostRepositoryRoomImpl(
     private val dao: PostDao
 ) : PostRepository {
 
-
     override fun getAll(): LiveData<List<Post>> = dao.getAll().map { list ->
         list.map {it.toDto()}
     }
